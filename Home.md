@@ -6,31 +6,31 @@ REST API для управления задачами.
 
 Группа управления отдельными задачами.
 
-- `GET /todo` - получить список todo;
-- `POST /todo` - создать новый todo;
-- `PUT /todo/<:id>` - обновить todo по id;
-- `DELETE /todo/<:id>` - удалить todo по id;
-- `GET /todo/<:id>` - получить todo по id;
+- `GET /todos` - получить список todo;
+- `POST /todos` - создать новый todo;
+- `PUT /todos/<:id>` - обновить todo по id;
+- `DELETE /todos/<:id>` - удалить todo по id;
+- `GET /todos/<:id>` - получить todo по id;
 
 ### Группа list
 
 Группа управления списками, в которые входят todo.
 
-- `GET /list` - получить список list;
-- `POST /list` - создать новый list;
-- `PUT /list/<:id>` - обновить list по id;
-- `DELETE /list/<:id>` - удалить list по id;
-- `GET /list/<:id>` - получить list по id;
+- `GET /lists` - получить список list;
+- `POST /lists` - создать новый list;
+- `PUT /lists/<:id>` - обновить list по id;
+- `DELETE /lists/<:id>` - удалить list по id;
+- `GET /lists/<:id>` - получить list по id;
 
 ### Группа project
 
 Группа управления проектами, в которые входят list.
 
-- `GET /project` - получить список project;
-- `POST /project` - создать новый project;
-- `PUT /project/<:id>` - обновить project по id;
-- `DELETE /project/<:id>` - удалить project по id;
-- `GET /project/<:id>` - получить project по id;
+- `GET /projects` - получить список project;
+- `POST /projects` - создать новый project;
+- `PUT /projects/<:id>` - обновить project по id;
+- `DELETE /projects/<:id>` - удалить project по id;
+- `GET /projects/<:id>` - получить project по id;
 
 ## Models
 
